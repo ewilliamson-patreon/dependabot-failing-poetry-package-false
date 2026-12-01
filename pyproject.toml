@@ -11,7 +11,7 @@ requests = "^2.18"
 [tool.poetry.dev-dependencies]
 black = "^18.5"
 flake8 = "^3.5"
-flake8-comprehensions = "^1.4"
+flake8-comprehensions = "^3.7"
 httmock = "^1.2"
 hypothesis = "^3.56"
 mypy = "^0.600"
